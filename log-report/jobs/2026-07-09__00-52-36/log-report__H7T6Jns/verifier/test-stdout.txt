@@ -1,0 +1,22 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________________________ test_json_structure_and_values ________________________
+
+    def test_json_structure_and_values():
+        """1. The agent must generate a file at /app/report.json containing the exact correct values for total_requests (integer), unique_ips (integer), and top_path (string)."""
+        report_path = Path("/app/report.json")
+    
+        assert report_path.exists(), "report.json was not found"
+    
+        with open(report_path, "r") as f:
+            data = json.load(f)
+    
+        assert "total_requests" in data, "Key 'total_requests' is missing"
+>       assert data["total_requests"] == 6, f"Expected 6 total_requests, got {data.get('total_requests')}"
+E       AssertionError: Expected 6 total_requests, got 5994
+E       assert 5994 == 6
+
+/tests/test_outputs.py:14: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_json_structure_and_values - AssertionEr...
+1 failed in 0.01s

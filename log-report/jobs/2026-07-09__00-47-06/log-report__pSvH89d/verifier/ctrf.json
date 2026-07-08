@@ -1,0 +1,29 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 1,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783538252.5282075,
+            "stop": 1783538252.5335639
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_json_structure_and_values",
+                "status": "passed",
+                "duration": 0.00046049899998479304,
+                "start": 1783538252.5328045,
+                "stop": 1783538252.5334282,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783538561.4486513,
+            "stop": 1783538561.4586856
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_json_structure_and_values",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005184590000339995,
+                "start": 1783538561.452778,
+                "stop": 1783538561.4585257,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_json_structure_and_values():\n        \"\"\"1. The agent must generate a file at /app/report.json containing the exact correct values for total_requests (integer), unique_ips (integer), and top_path (string).\"\"\"\n        report_path = Path(\"/app/report.json\")\n    \n        assert report_path.exists(), \"report.json was not found\"\n    \n        with open(report_path, \"r\") as f:\n            data = json.load(f)\n    \n        assert \"total_requests\" in data, \"Key 'total_requests' is missing\"\n>       assert data[\"total_requests\"] == 6, f\"Expected 6 total_requests, got {data.get('total_requests')}\"\nE       AssertionError: Expected 6 total_requests, got 5994\nE       assert 5994 == 6\n\n/tests/test_outputs.py:14: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783538416.195455,
+            "stop": 1783538416.2064183
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_json_structure_and_values",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005892920000292179,
+                "start": 1783538416.2003376,
+                "stop": 1783538416.2062225,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_json_structure_and_values():\n        \"\"\"1. The agent must generate a file at /app/report.json containing the exact correct values for total_requests (integer), unique_ips (integer), and top_path (string).\"\"\"\n        report_path = Path(\"/app/report.json\")\n    \n>       assert report_path.exists(), \"report.json was not found\"\nE       AssertionError: report.json was not found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:8: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
